@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom Beauty - About</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://i.pinimg.com">
+</head>
+<body>
+
+    <div id="header">
+        <div class="container">
+            <h1>Bloom Beauty</h1>
+            <p>Your trusted skincare and makeup guide</p>
+        </div>
+    </div>
+
+    <div id="search">
+        <div class="container">
+            <div class="search-wrapper">
+                <label for="searchInput" class="search-label">Search:</label>
+                <input type="search" id="searchInput" class="search-input" placeholder="Search products, brands, tips...">
+                <button class="btn btn-submit search-btn" type="button">Go</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="navigation">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div id="about-page">
+        <div class="container">
+            <h2>About Bloom Beauty</h2>
+            
+            <div class="about-content">
+                <h3>Our Story</h3>
+                <p>Bloom Beauty was founded in 2020 with a simple mission: to help people feel confident and beautiful in their own skin. We started as a small blog and have grown into a trusted resource for skincare and makeup advice.</p>
+
+                <h3>What We Do</h3>
+                <p>We test hundreds of beauty products each year and write honest, beginner-friendly reviews. Our team includes skincare experts, makeup artists, and beauty enthusiasts who are passionate about helping you find the right products for your needs.</p>
+
+                <h3>Our Values</h3>
+                <ul>
+                    <li><strong>Honesty:</strong> We always give our genuine opinion, whether positive or negative.</li>
+                    <li><strong>Inclusivity:</strong> Beauty is for everyone, regardless of age, skin type, or budget.</li>
+                    <li><strong>Education:</strong> We believe in teaching you how to use products, not just what to buy.</li>
+                    <li><strong>Simplicity:</strong> We keep things simple and easy to understand for beginners.</li>
+                </ul>
+
+                <h3>Meet the Team</h3>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <h4>Sarah Johnson</h4>
+                        <p>Founder & Head Editor</p>
+                    </div>
+                    <div class="team-member">
+                        <h4>Michael Chen</h4>
+                        <p>Skincare Specialist</p>
+                    </div>
+                    <div class="team-member">
+                        <h4>Emma Davis</h4>
+                        <p>Makeup Artist</p>
+                    </div>
+                    <div class="team-member">
+                        <h4>Lisa Patel</h4>
+                        <p>Content Writer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer">
+        <div class="container">
+            <p>&copy; 2026 Bloom Beauty. All rights reserved.</p>
+            <p>
+                <a href="#" class="footer-link">Privacy</a> |
+                <a href="#" class="footer-link">Terms</a> |
+                <a href="#" class="footer-link">Social</a>
+            </p>
+        </div>
+    </div>
+        <script>
+        function performSearch() {
+            var input = document.getElementById('searchInput').value;
+            if (input.trim() === '') {
+                alert('Please enter a search term.');
+                return;
+            }
+            alert('You searched for: "' + input + '"\n\nNo results found. Please try again.');
+        }
+
+        document.getElementById('searchInput').addEventListener('keypress', function(event) {
+            if (event.key === 'Enter') {
+                performSearch();
+            }
+        });
+    </script>
+
+</body>
+</html>
